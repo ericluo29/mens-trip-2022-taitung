@@ -1,0 +1,292 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2022 第二屆男人行 · 台東</title><style>body{margin:0;font-family:"Noto Serif TC",serif;background:#f6f1e7;color:#26303a}header{height:84vh;background:url(images/tai-058.jpg) center 38%/cover;display:flex;align-items:flex-end;color:#fff}header div{padding:40px;background:linear-gradient(transparent,rgba(15,35,55,.8));width:100%}h1{font-size:clamp(34px,7vw,64px);margin:0}header p{font-size:18px}nav{position:sticky;top:0;background:#14555aee;padding:10px;text-align:center;z-index:5}nav a{color:#e8f2f8;margin:0 8px;text-decoration:none;font-size:14px}section{max-width:1180px;margin:0 auto;padding:44px 20px}section>p{line-height:1.9;font-size:17px}.date{color:#17707a;letter-spacing:2px;font-size:14px}h2{font-size:32px;margin:8px 0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}figure{margin:0;background:#fff;padding:8px;box-shadow:0 2px 10px rgba(39,65,86,.12)}figure img{width:100%;height:300px;object-fit:cover;cursor:pointer;display:block}figcaption{padding:10px 4px 4px;font-size:15px;line-height:1.6}figcaption span{display:block;color:#999;font-size:12px}.mood{background:#efe3d0}.mood p{font-size:18px;line-height:2}#lb{display:none;position:fixed;inset:0;background:rgba(10,18,28,.95);z-index:50;text-align:center}#lb img{max-width:92vw;max-height:82vh;margin-top:4vh}#lb button{position:absolute;background:none;border:none;color:#fff;font-size:42px;cursor:pointer}#close{top:10px;right:22px}#prev{left:16px;top:45%}#next{right:16px;top:45%}#cap{color:#eee;padding:12px;font-size:16px}
+/* Motion effects v3 (no snow) */
+html{scroll-behavior:smooth}
+header,.hero{position:relative;overflow:hidden}
+header::before{content:"";position:absolute;inset:-6%;background-image:var(--hero,none);background-position:center 30%;background-size:cover;animation:kb 18s ease-in-out infinite alternate;z-index:0}
+header>*{position:relative;z-index:1}
+.hero>img{animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1) translateY(0)}to{transform:scale(1.12) translateY(-2%)}}
+h1{animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+#progress{position:fixed;top:0;left:0;height:3px;background:#e08a4c;width:0;z-index:99}
+html.motion figure,html.motion .card{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease;transform-style:preserve-3d;will-change:transform}
+html.motion figure.in,html.motion .card.in{opacity:1;transform:none}
+figure:hover,.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(0,0,0,.28)}
+figure img,.card img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+figure:hover img,.card:hover img{transform:scale(1.045)}
+.grid,.cards{perspective:900px}
+html.motion section h2,html.motion .ch h2{position:relative;display:inline-block}
+html.motion section h2::after,html.motion .ch h2::after{content:"";position:absolute;left:0;bottom:-6px;height:3px;width:0;background:linear-gradient(90deg,#e08a4c,#f0c040);transition:width 1s cubic-bezier(.2,.7,.2,1) .2s}
+html.motion section h2.in::after,html.motion .ch h2.in::after{width:100%}
+nav a{transition:color .25s}
+nav a.active{color:#ffd9ae;font-weight:700}
+#topBtn{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;background:#274156;color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(14px);transition:all .4s ease;z-index:60;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+#topBtn.show{opacity:1;pointer-events:auto;transform:none}
+#topBtn:hover{background:#e08a4c;transform:translateY(-3px)}
+#lb img{animation:zoomin .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes zoomin{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html.motion figure,html.motion .card{opacity:1;transform:none}}
+header::before{background-position:center 38%}</style><script>document.documentElement.classList.add('motion')</script></head><body>
+<header><div><h1>2022 第二屆男人行 · 台東</h1><p>2022 年 11 月 26 日 – 11 月 29 日 · 第二屆男人行 · 四位兄弟 · 旅行中總是有些驚奇及奇遇</p></div></header>
+<nav><a href="#ch1">11月26日</a><a href="#ch2">11月26日夜</a><a href="#ch3">11月27日</a><a href="#ch4">三仙台</a><a href="#ch5">新港漁港</a><a href="#ch6">東河奇遇</a><a href="#ch7">11月28日</a><a href="#ch8">七彩龍蝦</a><a href="#ch9">北回歸線</a><a href="#ch10">11月29日</a><a href="#ch11">回程</a><a href="#mood">心情寫照</a></nav>
+<section id="ch1"><div class="date">2022 年 11 月 26 日</div><h2>11月26日 · 高鐵南下，租車上路</h2><p>第二屆男人行，換個走法：坐高鐵到高雄，租一台白色休旅車，行李裡還塞著啤酒。車站集合、取車、儀表板亮起，方向盤一轉，往台東去。午餐先在粉紅圓桌邊吃飽——這一趟不趕路，驚奇都在路上等著。</p><div class="grid"><figure><img src="images/tai-001.jpg" alt="出發清晨從高處望向車站周邊，雲層壓著城市天際線" loading="lazy"><figcaption>出發清晨從高處望向車站周邊，雲層壓著城市天際線<span>2022-11-26 09:44</span></figcaption></figure>
+<figure><img src="images/tai-002.jpg" alt="行李袋裡塞著幾罐啤酒，還沒上路就先備好慶祝的味道" loading="lazy"><figcaption>行李袋裡塞著幾罐啤酒，還沒上路就先備好慶祝的味道<span>2022-11-26 09:46</span></figcaption></figure>
+<figure><img src="images/tai-003.jpg" alt="四位兄弟拖著行李在車站大廳集合，口罩下藏不住出遊心情" loading="lazy"><figcaption>四位兄弟拖著行李在車站大廳集合，口罩下藏不住出遊心情<span>2022-11-26</span></figcaption></figure>
+<figure><img src="images/tai-004.jpg" alt="抵達後在車站前再合照一張，行李排成一列，旅程正式開始" loading="lazy"><figcaption>抵達後在車站前再合照一張，行李排成一列，旅程正式開始<span>2022-11-26</span></figcaption></figure>
+<figure><img src="images/tai-005.jpg" alt="白色休旅車停在租車處，側後角度看起來俐落又能裝" loading="lazy"><figcaption>白色休旅車停在租車處，側後角度看起來俐落又能裝<span>2022-11-26 11:40</span></figcaption></figure>
+<figure><img src="images/tai-006.jpg" alt="取車時從車頭拍一張，兄弟們在旁邊走動，準備上路往台東" loading="lazy"><figcaption>取車時從車頭拍一張，兄弟們在旁邊走動，準備上路往台東<span>2022-11-26 11:40</span></figcaption></figure>
+<figure><img src="images/tai-007.jpg" alt="儀表板亮起，油量與里程都就緒，方向盤後是這趟的公路" loading="lazy"><figcaption>儀表板亮起，油量與里程都就緒，方向盤後是這趟的公路<span>2022-11-26 11:44</span></figcaption></figure>
+<figure><img src="images/tai-008.jpg" alt="午餐店門口四人自拍，背後樓房招牌與笑臉一起入鏡" loading="lazy"><figcaption>午餐店門口四人自拍，背後樓房招牌與笑臉一起入鏡<span>2022-11-26 13:25</span></figcaption></figure>
+<figure><img src="images/tai-009.jpg" alt="餐廳門口掛著「蔡英文總統愛吃的店」橫幅，兄弟們正走進去" loading="lazy"><figcaption>餐廳門口掛著「蔡英文總統愛吃的店」橫幅，兄弟們正走進去<span>2022-11-26 13:25</span></figcaption></figure>
+<figure><img src="images/tai-010.jpg" alt="粉紅桌布圓桌擺滿菜，一人站著分菜，其他人圍坐等開動" loading="lazy"><figcaption>粉紅桌布圓桌擺滿菜，一人站著分菜，其他人圍坐等開動<span>2022-11-26 13:37</span></figcaption></figure>
+<figure><img src="images/tai-011.jpg" alt="三位兄弟坐在粉紅圓桌邊端碗吃飯，桌上菜色吃得正熱鬧" loading="lazy"><figcaption>三位兄弟坐在粉紅圓桌邊端碗吃飯，桌上菜色吃得正熱鬧<span>2022-11-26 13:37</span></figcaption></figure>
+</div></section>
+<section id="ch2"><div class="date">2022 年 11 月 26 日</div><h2>11月26日 · 市集燈籠與民宿火鍋</h2><p>傍晚鑽進市集：彩繪燈籠掛在樹下，波浪形屋頂的建築在陰天裡展開，入夜後亮起藍光，像海浪停在市集上方。戶外小舞台有人彈唱，啤酒舉起來，第一天先慶祝。回民宿還沒完——燈箱寫著「還醉江月」，客廳火鍋滾起來，宵夜配夜話，兄弟的夜晚總是比較長。</p><div class="grid"><figure><img src="images/tai-012.jpg" alt="路邊樹下掛著彩繪燈籠，傍晚的市集入口多了一點節慶感" loading="lazy"><figcaption>路邊樹下掛著彩繪燈籠，傍晚的市集入口多了一點節慶感<span>2022-11-26 16:47</span></figcaption></figure>
+<figure><img src="images/tai-013.jpg" alt="近看一盞橘紅彩繪燈籠，圖案鮮明，在綠樹間格外搶眼" loading="lazy"><figcaption>近看一盞橘紅彩繪燈籠，圖案鮮明，在綠樹間格外搶眼<span>2022-11-26 16:48</span></figcaption></figure>
+<figure><img src="images/tai-014.jpg" alt="四人在台灣好基金會招牌旁合照，背後是草地與市集攤位" loading="lazy"><figcaption>四人在台灣好基金會招牌旁合照，背後是草地與市集攤位<span>2022-11-26 16:50</span></figcaption></figure>
+<figure><img src="images/tai-015.jpg" alt="石板步道一路延伸，右側市集攤位排開，傍晚人潮還不擁擠" loading="lazy"><figcaption>石板步道一路延伸，右側市集攤位排開，傍晚人潮還不擁擠<span>2022-11-26 16:51</span></figcaption></figure>
+<figure><img src="images/tai-016.jpg" alt="兄弟們停在攤位前看商品，木作小物擺滿桌，挑得認真" loading="lazy"><figcaption>兄弟們停在攤位前看商品，木作小物擺滿桌，挑得認真<span>2022-11-26 16:57</span></figcaption></figure>
+<figure><img src="images/tai-017.jpg" alt="波浪形屋頂的建築在陰天裡展開，貨櫃小店藏在拱形下方" loading="lazy"><figcaption>波浪形屋頂的建築在陰天裡展開，貨櫃小店藏在拱形下方<span>2022-11-26 17:09</span></figcaption></figure>
+<figure><img src="images/tai-018.jpg" alt="一人背著包站在小吃攤前看菜單，燈光把攤位照得暖暖的" loading="lazy"><figcaption>一人背著包站在小吃攤前看菜單，燈光把攤位照得暖暖的<span>2022-11-26 17:17</span></figcaption></figure>
+<figure><img src="images/tai-019.jpg" alt="三位兄弟坐在木桌邊等餐，背後整排攤位與燈光很有夜市感" loading="lazy"><figcaption>三位兄弟坐在木桌邊等餐，背後整排攤位與燈光很有夜市感<span>2022-11-26 17:27</span></figcaption></figure>
+<figure><img src="images/tai-020.jpg" alt="兩杯生啤酒端上桌，泡沫綿密，第一天晚上先乾一杯再說" loading="lazy"><figcaption>兩杯生啤酒端上桌，泡沫綿密，第一天晚上先乾一杯再說<span>2022-11-26 17:33</span></figcaption></figure>
+<figure><img src="images/tai-021.jpg" alt="四人圍桌舉杯自拍，笑聲和啤酒一起滿出來，氣氛正好" loading="lazy"><figcaption>四人圍桌舉杯自拍，笑聲和啤酒一起滿出來，氣氛正好<span>2022-11-26 17:34</span></figcaption></figure>
+<figure><img src="images/tai-022.jpg" alt="兩位兄弟拿著小吃對鏡頭比劃，吃到一半還不忘搞笑" loading="lazy"><figcaption>兩位兄弟拿著小吃對鏡頭比劃，吃到一半還不忘搞笑<span>2022-11-26 17:45</span></figcaption></figure>
+<figure><img src="images/tai-023.jpg" alt="桌上擺著烤物與小菜，三人邊吃邊聊，晚餐進入尾聲" loading="lazy"><figcaption>桌上擺著烤物與小菜，三人邊吃邊聊，晚餐進入尾聲<span>2022-11-26 18:01</span></figcaption></figure>
+<figure><img src="images/tai-024.jpg" alt="兩位兄弟隔桌聊天，一人手勢比劃著，聊得正起勁" loading="lazy"><figcaption>兩位兄弟隔桌聊天，一人手勢比劃著，聊得正起勁<span>2022-11-26 18:19</span></figcaption></figure>
+<figure><img src="images/tai-025.jpg" alt="入夜後步道兩旁燈籠亮起，樹影與石板路把市集拉得很長" loading="lazy"><figcaption>入夜後步道兩旁燈籠亮起，樹影與石板路把市集拉得很長<span>2022-11-26 18:46</span></figcaption></figure>
+<figure><img src="images/tai-026.jpg" alt="戶外小舞台串燈高掛，觀眾坐在碎石地上聽現場演出" loading="lazy"><figcaption>戶外小舞台串燈高掛，觀眾坐在碎石地上聽現場演出<span>2022-11-26 18:48</span></figcaption></figure>
+<figure><img src="images/tai-027.jpg" alt="夜裡四人在市集燈光前勾肩合照，背後攤位還熱鬧著" loading="lazy"><figcaption>夜裡四人在市集燈光前勾肩合照，背後攤位還熱鬧著<span>2022-11-26 18:49</span></figcaption></figure>
+<figure><img src="images/tai-028.jpg" alt="一人自拍入鏡，背後波浪屋頂亮起藍光，夜色裡特別醒目" loading="lazy"><figcaption>一人自拍入鏡，背後波浪屋頂亮起藍光，夜色裡特別醒目<span>2022-11-26 18:52</span></figcaption></figure>
+<figure><img src="images/tai-029.jpg" alt="舞台上樂手戴帽彈唱，燈串與音箱把小廣場變成演唱會" loading="lazy"><figcaption>舞台上樂手戴帽彈唱，燈串與音箱把小廣場變成演唱會<span>2022-11-26 18:53</span></figcaption></figure>
+<figure><img src="images/tai-030.jpg" alt="波浪屋建築夜裡整排亮燈，藍色屋頂像海浪停在市集上方" loading="lazy"><figcaption>波浪屋建築夜裡整排亮燈，藍色屋頂像海浪停在市集上方<span>2022-11-26 18:57</span></figcaption></figure>
+<figure><img src="images/tai-031.jpg" alt="四人站在亮燈的波浪屋前合照，第一天晚上在這裡收尾" loading="lazy"><figcaption>四人站在亮燈的波浪屋前合照，第一天晚上在這裡收尾<span>2022-11-26 18:58</span></figcaption></figure>
+<figure><img src="images/tai-032.jpg" alt="民宿房間兩張床鋪得整齊，藍牆與小沙發讓空間顯得溫馨" loading="lazy"><figcaption>民宿房間兩張床鋪得整齊，藍牆與小沙發讓空間顯得溫馨<span>2022-11-26 20:43</span></figcaption></figure>
+<figure><img src="images/tai-033.jpg" alt="夜裡燈箱亮著「還醉江月」四個字，民宿的名字很有酒意" loading="lazy"><figcaption>夜裡燈箱亮著「還醉江月」四個字，民宿的名字很有酒意<span>2022-11-26 20:44</span></figcaption></figure>
+<figure><img src="images/tai-034.jpg" alt="回到民宿客廳，兩人在吧檯邊忙著準備宵夜，燈光昏黃" loading="lazy"><figcaption>回到民宿客廳，兩人在吧檯邊忙著準備宵夜，燈光昏黃<span>2022-11-26 21:35</span></figcaption></figure>
+<figure><img src="images/tai-035.jpg" alt="電磁爐上火鍋滾得正旺，丸子與海鮮浮沉，宵夜開鍋了" loading="lazy"><figcaption>電磁爐上火鍋滾得正旺，丸子與海鮮浮沉，宵夜開鍋了<span>2022-11-26 21:35</span></figcaption></figure>
+<figure><img src="images/tai-036.jpg" alt="幾隻手在桌邊碰杯，青菜與火鍋在旁，兄弟夜話正開始" loading="lazy"><figcaption>幾隻手在桌邊碰杯，青菜與火鍋在旁，兄弟夜話正開始<span>2022-11-26 21:38</span></figcaption></figure>
+<figure><img src="images/tai-037.jpg" alt="四人在客廳舉杯自拍，電視還開著，笑臉比燈光還亮" loading="lazy"><figcaption>四人在客廳舉杯自拍，電視還開著，笑臉比燈光還亮<span>2022-11-26 21:39</span></figcaption></figure>
+</div></section>
+<section id="ch3"><div class="date">2022 年 11 月 27 日</div><h2>11月27日 · 清晨海岸，沿路看海</h2><p>清晨從田野與低雲裡醒來，公路貼著海岸走：椰子樹、礁石、銀灰色的海，路邊金色佛像立在黃色建築前。岩洞前擺拳勢、盤坐、雙手合十，四個大男人玩心比誰都重。台東的早晨不催人，慢慢開，慢慢看。</p><div class="grid"><figure><img src="images/tai-038.jpg" alt="清晨從民宿外望去，綠色田野後是層層山巒與低雲" loading="lazy"><figcaption>清晨從民宿外望去，綠色田野後是層層山巒與低雲<span>2022-11-27 07:15</span></figcaption></figure>
+<figure><img src="images/tai-039.jpg" alt="椰子樹與綠葉之間露出海面，清晨的海岸安靜得像還沒醒" loading="lazy"><figcaption>椰子樹與綠葉之間露出海面，清晨的海岸安靜得像還沒醒<span>2022-11-27 07:18</span></figcaption></figure>
+<figure><img src="images/tai-040.jpg" alt="公路彎向山腳，遠處白色尖塔建築立在雲霧繚繞的山邊" loading="lazy"><figcaption>公路彎向山腳，遠處白色尖塔建築立在雲霧繚繞的山邊<span>2022-11-27 07:50</span></figcaption></figure>
+<figure><img src="images/tai-041.jpg" alt="高高的椰子樹排在草地上，樹影後是灰藍色的海與天空" loading="lazy"><figcaption>高高的椰子樹排在草地上，樹影後是灰藍色的海與天空<span>2022-11-27 07:52</span></figcaption></figure>
+<figure><img src="images/tai-042.jpg" alt="寬闊公路貼著海岸延伸，雲霧纏在青山腰上，車行其間" loading="lazy"><figcaption>寬闊公路貼著海岸延伸，雲霧纏在青山腰上，車行其間<span>2022-11-27 07:53</span></figcaption></figure>
+<figure><img src="images/tai-043.jpg" alt="礁石與草坡下是平靜海面，陰天把海染成一片銀灰" loading="lazy"><figcaption>礁石與草坡下是平靜海面，陰天把海染成一片銀灰<span>2022-11-27 08:05</span></figcaption></figure>
+<figure><img src="images/tai-044.jpg" alt="路邊黃色建築前立著金色佛像，綠草坪襯得格外莊嚴醒目" loading="lazy"><figcaption>路邊黃色建築前立著金色佛像，綠草坪襯得格外莊嚴醒目<span>2022-11-27 08:06</span></figcaption></figure>
+<figure><img src="images/tai-045.jpg" alt="海岸在前方彎成一道弧，浪花輕拍礁石，山影壓在遠處" loading="lazy"><figcaption>海岸在前方彎成一道弧，浪花輕拍礁石，山影壓在遠處<span>2022-11-27 08:07</span></figcaption></figure>
+<figure><img src="images/tai-046.jpg" alt="黑礁石散布在淺灘上，白浪一波波推上岸，陰天也很有力道" loading="lazy"><figcaption>黑礁石散布在淺灘上，白浪一波波推上岸，陰天也很有力道<span>2022-11-27 08:09</span></figcaption></figure>
+<figure><img src="images/tai-047.jpg" alt="站在草坡高處看海灣彎向遠山，浪線沿著礁石慢慢收尾" loading="lazy"><figcaption>站在草坡高處看海灣彎向遠山，浪線沿著礁石慢慢收尾<span>2022-11-27 08:15</span></figcaption></figure>
+<figure><img src="images/tai-048.jpg" alt="一人戴帽在鄉間小路自拍，背後路面空無一人，晨光柔和" loading="lazy"><figcaption>一人戴帽在鄉間小路自拍，背後路面空無一人，晨光柔和<span>2022-11-27 08:17</span></figcaption></figure>
+<figure><img src="images/tai-049.jpg" alt="陽台邊九重葛開得鮮紅，盆栽排成一列，遠山雲霧繚繞" loading="lazy"><figcaption>陽台邊九重葛開得鮮紅，盆栽排成一列，遠山雲霧繚繞<span>2022-11-27 08:24</span></figcaption></figure>
+<figure><img src="images/tai-050.jpg" alt="一人在岩洞前擺出弓步拳勢，另一人站在洞口，玩心大發" loading="lazy"><figcaption>一人在岩洞前擺出弓步拳勢，另一人站在洞口，玩心大發<span>2022-11-27</span></figcaption></figure>
+<figure><img src="images/tai-051.jpg" alt="黑狗趴在咖啡座位旁休息，木桌椅與藍簾讓畫面很悠閒" loading="lazy"><figcaption>黑狗趴在咖啡座位旁休息，木桌椅與藍簾讓畫面很悠閒<span>2022-11-27</span></figcaption></figure>
+<figure><img src="images/tai-052.jpg" alt="穿橘衣的兄弟站在岩洞裡雙手合十，岩石像天然的舞台" loading="lazy"><figcaption>穿橘衣的兄弟站在岩洞裡雙手合十，岩石像天然的舞台<span>2022-11-27</span></figcaption></figure>
+<figure><img src="images/tai-053.jpg" alt="翠綠梯田一路鋪向山腳，雲霧停在山腰，農舍點綴其間" loading="lazy"><figcaption>翠綠梯田一路鋪向山腳，雲霧停在山腰，農舍點綴其間<span>2022-11-27</span></figcaption></figure>
+<figure><img src="images/tai-054.jpg" alt="一人在岩洞前草地上盤坐，背後巨岩與藍天，姿態很放鬆" loading="lazy"><figcaption>一人在岩洞前草地上盤坐，背後巨岩與藍天，姿態很放鬆<span>2022-11-27</span></figcaption></figure>
+</div></section>
+<section id="ch4"><div class="date">2022 年 11 月 27 日</div><h2>11月27日 · 三仙台，八拱橋下</h2><p>石板步道直通海邊，八拱橋跨過礫石灘連向礁島。四位兄弟在海灘上並排合照，手裡還拿著飲料；接著輪流當主角——坐礫石、站浪邊、舉杯、戴墨鏡，觀景亭裡並排背影望海。礁岩縫裡開著紫色小花，浪花在石縫間翻湧，這裡的時間走得特別慢。</p><div class="grid"><figure><img src="images/tai-055.jpg" alt="石板步道直通海邊，遠處三仙台八拱橋與礁島一起入鏡" loading="lazy"><figcaption>石板步道直通海邊，遠處三仙台八拱橋與礁島一起入鏡<span>2022-11-27 10:12</span></figcaption></figure>
+<figure><img src="images/tai-056.jpg" alt="礫石海灘旁海水清透，八拱橋跨向礁島，是三仙台的招牌景" loading="lazy"><figcaption>礫石海灘旁海水清透，八拱橋跨向礁島，是三仙台的招牌景<span>2022-11-27 10:15</span></figcaption></figure>
+<figure><img src="images/tai-057.jpg" alt="兩位兄弟背對鏡頭站在礫石灘上，一人舉起手機拍海與橋" loading="lazy"><figcaption>兩位兄弟背對鏡頭站在礫石灘上，一人舉起手機拍海與橋<span>2022-11-27 10:15</span></figcaption></figure>
+<figure><img src="images/tai-058.jpg" alt="四位兄弟站在礫石海灘上合照，身後八拱橋跨海而去" loading="lazy"><figcaption>四位兄弟站在礫石海灘上合照，身後八拱橋跨海而去<span>2022-11-27 10:16</span></figcaption></figure>
+<figure><img src="images/tai-059.jpg" alt="自拍角度把四張笑臉與彎曲海岸一起收進來，八拱橋在遠處" loading="lazy"><figcaption>自拍角度把四張笑臉與彎曲海岸一起收進來，八拱橋在遠處<span>2022-11-27 10:17</span></figcaption></figure>
+<figure><img src="images/tai-060.jpg" alt="穿橘衣的兄弟坐在礫石灘上回頭看鏡頭，海浪在身後捲起" loading="lazy"><figcaption>穿橘衣的兄弟坐在礫石灘上回頭看鏡頭，海浪在身後捲起<span>2022-11-27 10:32</span></figcaption></figure>
+<figure><img src="images/tai-061.jpg" alt="穿灰衣的兄弟站在浪邊礫石上，八拱橋與礁島在身後" loading="lazy"><figcaption>穿灰衣的兄弟站在浪邊礫石上，八拱橋與礁島在身後<span>2022-11-27 10:32</span></figcaption></figure>
+<figure><img src="images/tai-062.jpg" alt="穿藍衣的兄弟站在海灘上舉杯比劃，浪花正拍上礫石" loading="lazy"><figcaption>穿藍衣的兄弟站在海灘上舉杯比劃，浪花正拍上礫石<span>2022-11-27 10:33</span></figcaption></figure>
+<figure><img src="images/tai-063.jpg" alt="戴墨鏡的兄弟站在礫石灘上，背後海面與八拱橋一字展開" loading="lazy"><figcaption>戴墨鏡的兄弟站在礫石灘上，背後海面與八拱橋一字展開<span>2022-11-27 10:33</span></figcaption></figure>
+<figure><img src="images/tai-064.jpg" alt="一人在觀景亭裡背對鏡頭坐著，望遠鏡旁是整片海與遠山" loading="lazy"><figcaption>一人在觀景亭裡背對鏡頭坐著，望遠鏡旁是整片海與遠山<span>2022-11-27 10:39</span></figcaption></figure>
+<figure><img src="images/tai-065.jpg" alt="穿藍衣的兄弟坐在觀景亭欄杆上，背後海天一色，笑得輕鬆" loading="lazy"><figcaption>穿藍衣的兄弟坐在觀景亭欄杆上，背後海天一色，笑得輕鬆<span>2022-11-27 10:43</span></figcaption></figure>
+<figure><img src="images/tai-066.jpg" alt="三位兄弟並排坐在觀景亭長椅上，背影一起望向大海" loading="lazy"><figcaption>三位兄弟並排坐在觀景亭長椅上，背影一起望向大海<span>2022-11-27 10:46</span></figcaption></figure>
+<figure><img src="images/tai-067.jpg" alt="海浪衝進礁石凹槽激起白花，岩石縫裡藏著小小瀑布" loading="lazy"><figcaption>海浪衝進礁石凹槽激起白花，岩石縫裡藏著小小瀑布<span>2022-11-27 10:52</span></figcaption></figure>
+<figure><img src="images/tai-068.jpg" alt="八拱橋從礁石群上方跨過，橋身弧線與海面相映成趣" loading="lazy"><figcaption>八拱橋從礁石群上方跨過，橋身弧線與海面相映成趣<span>2022-11-27 10:54</span></figcaption></figure>
+<figure><img src="images/tai-069.jpg" alt="穿藍衣的兄弟坐在礁石上張開雙臂，八拱橋在身後展開" loading="lazy"><figcaption>穿藍衣的兄弟坐在礁石上張開雙臂，八拱橋在身後展開<span>2022-11-27 10:56</span></figcaption></figure>
+<figure><img src="images/tai-070.jpg" alt="兩位兄弟站在礁石上嬉鬧，一人從背後扶住另一人，笑聲不斷" loading="lazy"><figcaption>兩位兄弟站在礁石上嬉鬧，一人從背後扶住另一人，笑聲不斷<span>2022-11-27 10:57</span></figcaption></figure>
+<figure><img src="images/tai-071.jpg" alt="三仙台礁岩上兩人並肩舉手指向天空與海面" loading="lazy"><figcaption>三仙台礁岩上兩人並肩舉手指向天空與海面<span>2022-11-27 10:57</span></figcaption></figure>
+<figure><img src="images/tai-072.jpg" alt="坐在三仙台礁岩上，身後是跨海八拱橋" loading="lazy"><figcaption>坐在三仙台礁岩上，身後是跨海八拱橋<span>2022-11-27 10:58</span></figcaption></figure>
+<figure><img src="images/tai-073.jpg" alt="礁岩夾著海水通道，海浪在石縫間翻湧" loading="lazy"><figcaption>礁岩夾著海水通道，海浪在石縫間翻湧<span>2022-11-27 10:59</span></figcaption></figure>
+<figure><img src="images/tai-074.jpg" alt="紅衣站在礁岩峽谷間，朝鏡頭揮手" loading="lazy"><figcaption>紅衣站在礁岩峽谷間，朝鏡頭揮手<span>2022-11-27 11:01</span></figcaption></figure>
+<figure><img src="images/tai-075.jpg" alt="斜靠巨大礁岩，雙臂張開擺出俏皮姿勢" loading="lazy"><figcaption>斜靠巨大礁岩，雙臂張開擺出俏皮姿勢<span>2022-11-27 11:01</span></figcaption></figure>
+<figure><img src="images/tai-076.jpg" alt="站在兩塊巨岩之間，高舉一隻手打招呼" loading="lazy"><figcaption>站在兩塊巨岩之間，高舉一隻手打招呼<span>2022-11-27 11:02</span></figcaption></figure>
+<figure><img src="images/tai-077.jpg" alt="藍衣彎身推著礁岩，假裝要把巨石推開" loading="lazy"><figcaption>藍衣彎身推著礁岩，假裝要把巨石推開<span>2022-11-27 11:02</span></figcaption></figure>
+<figure><img src="images/tai-078.jpg" alt="在礁岩通道裡高舉雙手，遠處露出海面" loading="lazy"><figcaption>在礁岩通道裡高舉雙手，遠處露出海面<span>2022-11-27 11:03</span></figcaption></figure>
+<figure><img src="images/tai-079.jpg" alt="礁岩縫裡開著一叢紫色小花，靜靜綻放" loading="lazy"><figcaption>礁岩縫裡開著一叢紫色小花，靜靜綻放<span>2022-11-27 11:05</span></figcaption></figure>
+</div></section>
+<section id="ch5"><div class="date">2022 年 11 月 27 日</div><h2>11月27日 · 椰子樹草地，新港吃海鮮</h2><p>離開三仙台，椰子樹下再自拍一輪，四顆頭圍成一圈仰望藍天，笑得開懷。午餐到新港漁港，「順大新港」海鮮櫃前挑選，圓桌上清蒸魚與炒海鮮熱氣正盛。吃飽喝足，下午的路往東河去——誰也沒想到，橋頭有一場奇遇在等。</p><div class="grid"><figure><img src="images/tai-080.jpg" alt="椰子樹下彎曲步道旁，一人張開雙臂入鏡" loading="lazy"><figcaption>椰子樹下彎曲步道旁，一人張開雙臂入鏡<span>2022-11-27 11:26</span></figcaption></figure>
+<figure><img src="images/tai-081.jpg" alt="四兄弟在椰子樹與藍天下自拍合影" loading="lazy"><figcaption>四兄弟在椰子樹與藍天下自拍合影<span>2022-11-27 11:27</span></figcaption></figure>
+<figure><img src="images/tai-082.jpg" alt="四顆頭圍成一圈仰望藍天，笑得開懷" loading="lazy"><figcaption>四顆頭圍成一圈仰望藍天，笑得開懷<span>2022-11-27 11:28</span></figcaption></figure>
+<figure><img src="images/tai-083.jpg" alt="林間步道上自拍，兄弟們走在身後" loading="lazy"><figcaption>林間步道上自拍，兄弟們走在身後<span>2022-11-27 11:52</span></figcaption></figure>
+<figure><img src="images/tai-084.jpg" alt="長滿青苔的礁岩上，留著清楚的腳印痕跡" loading="lazy"><figcaption>長滿青苔的礁岩上，留著清楚的腳印痕跡<span>2022-11-27 11:58</span></figcaption></figure>
+<figure><img src="images/tai-085.jpg" alt="四兄弟站在草地與巨大礁岩前合影" loading="lazy"><figcaption>四兄弟站在草地與巨大礁岩前合影<span>2022-11-27 12:00</span></figcaption></figure>
+<figure><img src="images/tai-086.jpg" alt="草地上四兄弟靠近鏡頭，笑著自拍一張" loading="lazy"><figcaption>草地上四兄弟靠近鏡頭，笑著自拍一張<span>2022-11-27 12:01</span></figcaption></figure>
+<figure><img src="images/tai-087.jpg" alt="一人坐在涼亭欄杆上，望向遠方山海" loading="lazy"><figcaption>一人坐在涼亭欄杆上，望向遠方山海<span>2022-11-27 12:09</span></figcaption></figure>
+<figure><img src="images/tai-088.jpg" alt="綠意前方的海灣與礁岩，藍天白雲相映" loading="lazy"><figcaption>綠意前方的海灣與礁岩，藍天白雲相映<span>2022-11-27 12:15</span></figcaption></figure>
+<figure><img src="images/tai-089.jpg" alt="漁港裡停著漁船，平靜水面映著陰天" loading="lazy"><figcaption>漁港裡停著漁船，平靜水面映著陰天<span>2022-11-27 13:01</span></figcaption></figure>
+<figure><img src="images/tai-090.jpg" alt="順大新港餐廳裡，一人站在海鮮櫃前挑選" loading="lazy"><figcaption>順大新港餐廳裡，一人站在海鮮櫃前挑選<span>2022-11-27 13:07</span></figcaption></figure>
+<figure><img src="images/tai-091.jpg" alt="四兄弟圍著圓桌吃海鮮，朝鏡頭比手勢" loading="lazy"><figcaption>四兄弟圍著圓桌吃海鮮，朝鏡頭比手勢<span>2022-11-27 13:37</span></figcaption></figure>
+<figure><img src="images/tai-092.jpg" alt="桌上擺著清蒸魚與炒海鮮，熱氣正盛" loading="lazy"><figcaption>桌上擺著清蒸魚與炒海鮮，熱氣正盛<span>2022-11-27 13:37</span></figcaption></figure>
+</div></section>
+<section id="ch6"><div class="date">2022 年 11 月 27 日</div><h2>11月27日 · 東河奇遇，舊橋旁的咖啡</h2><p>河谷上方橫跨一座紅橋，那是舊東河橋。橋旁樹下擺著長長的竹桌，四位兄弟圍坐喝咖啡，咖啡廳的女孩端來飲品，輕輕放在竹桌上。當時只覺得這地方舒服、這杯咖啡好喝；後來才知道，這間「千千咖啡」背後是一個追夢的故事——女孩千千獨自經營，把破舊老屋一點一點改成咖啡廳與民宿（故事出處見心情寫照，<a href="https://zeno.fm/podcast/chuang-ye-ge-zhong-lang/episodes/ep-33-ba-she-ku-bian-cheng-ka-fei-ting-ba-fei-xu-bian-cheng-wen-qing-min-su-ni-mei-ting-guo-de-chuang-ye-gu-shi-lai-zi-zuichill-de-dong-he-ft-qian-qian-ka-feix-dong-he-lao-su-shexlafin-chuang-ban-ren-yang-qian-pei/" target="_blank" rel="noopener">Podcast《創業各種浪》EP33</a>）。傍晚走上橋面，夕陽把天空染成粉紅，四個人擠進鏡頭——奇遇往往就是這樣，來的時候不敲門。</p><div class="grid"><figure><img src="images/tai-093.jpg" alt="河谷上方橫跨一座紅橋，綠山環抱溪流" loading="lazy"><figcaption>河谷上方橫跨一座紅橋，綠山環抱溪流<span>2022-11-27 15:02</span></figcaption></figure>
+<figure><img src="images/tai-094.jpg" alt="溪流穿過綠色峽谷，巨石散落在河床上" loading="lazy"><figcaption>溪流穿過綠色峽谷，巨石散落在河床上<span>2022-11-27 15:02</span></figcaption></figure>
+<figure><img src="images/tai-095.jpg" alt="竹桌旁兩兄弟坐著聊天，一人比出讚的手勢" loading="lazy"><figcaption>竹桌旁兩兄弟坐著聊天，一人比出讚的手勢<span>2022-11-27 15:09</span></figcaption></figure>
+<figure><img src="images/tai-096.jpg" alt="咖啡廳的女孩端來飲品，輕輕放在竹桌上" loading="lazy"><figcaption>咖啡廳的女孩端來飲品，輕輕放在竹桌上<span>2022-11-27 15:33</span></figcaption></figure>
+<figure><img src="images/tai-097.jpg" alt="長長竹桌旁兩人對坐，杯裡飲品已上桌" loading="lazy"><figcaption>長長竹桌旁兩人對坐，杯裡飲品已上桌<span>2022-11-27 15:35</span></figcaption></figure>
+<figure><img src="images/tai-098.jpg" alt="四兄弟圍坐樹下竹桌，背景是綠意山景" loading="lazy"><figcaption>四兄弟圍坐樹下竹桌，背景是綠意山景<span>2022-11-27 15:41</span></figcaption></figure>
+<figure><img src="images/tai-099.jpg" alt="三人站在草原上，身後是層疊的青山" loading="lazy"><figcaption>三人站在草原上，身後是層疊的青山<span>2022-11-27 17:03</span></figcaption></figure>
+<figure><img src="images/tai-100.jpg" alt="四兄弟在草地自拍，身後遠山與紅橋入鏡" loading="lazy"><figcaption>四兄弟在草地自拍，身後遠山與紅橋入鏡<span>2022-11-27 17:03</span></figcaption></figure>
+<figure><img src="images/tai-101.jpg" alt="三人站在石板小徑上，朝鏡頭揮手" loading="lazy"><figcaption>三人站在石板小徑上，朝鏡頭揮手<span>2022-11-27 17:08</span></figcaption></figure>
+<figure><img src="images/tai-102.jpg" alt="四兄弟在河邊自拍，紛紛豎起大拇指" loading="lazy"><figcaption>四兄弟在河邊自拍，紛紛豎起大拇指<span>2022-11-27 17:16</span></figcaption></figure>
+<figure><img src="images/tai-103.jpg" alt="三人並肩走在橋面上，夕陽把天空染暖" loading="lazy"><figcaption>三人並肩走在橋面上，夕陽把天空染暖<span>2022-11-27 17:17</span></figcaption></figure>
+<figure><img src="images/tai-104.jpg" alt="夕陽粉紅天幕下，四兄弟擠進鏡頭自拍" loading="lazy"><figcaption>夕陽粉紅天幕下，四兄弟擠進鏡頭自拍<span>2022-11-27 17:19</span></figcaption></figure>
+<figure><img src="images/tai-105.jpg" alt="傍晚的橋面空無一人，晚霞映在天邊" loading="lazy"><figcaption>傍晚的橋面空無一人，晚霞映在天邊<span>2022-11-27 17:19</span></figcaption></figure>
+<figure><img src="images/tai-106.jpg" alt="晚餐桌邊四兄弟舉杯合影，菜餚擺滿桌" loading="lazy"><figcaption>晚餐桌邊四兄弟舉杯合影，菜餚擺滿桌<span>2022-11-27 18:48</span></figcaption></figure>
+<figure><img src="images/tai-107.jpg" alt="三人埋頭吃麵配小菜，吃得津津有味" loading="lazy"><figcaption>三人埋頭吃麵配小菜，吃得津津有味<span>2022-11-27 18:48</span></figcaption></figure>
+<figure><img src="images/tai-108.jpg" alt="夜裡一人坐在椅上，雙手各拿一杯飲料" loading="lazy"><figcaption>夜裡一人坐在椅上，雙手各拿一杯飲料<span>2022-11-27 23:33</span></figcaption></figure>
+</div></section>
+<section id="ch7"><div class="date">2022 年 11 月 28 日</div><h2>11月28日 · 公路田野，露台望海</h2><p>第三天陽光大好。筆直公路伸向遠山，四位兄弟在路中央張臂、蹲馬步、伸直一條腿，搞笑姿勢一個接一個；田野金黃、群山披雲，露台欄杆前山海都在身後。男人行的公路照從來不是風景照，是兄弟們把自己放進風景裡的證明。</p><div class="grid"><figure><img src="images/tai-109.jpg" alt="四兄弟站在花草露台上，藍天白雲為背景" loading="lazy"><figcaption>四兄弟站在花草露台上，藍天白雲為背景<span>2022-11-28 09:32</span></figcaption></figure>
+<figure><img src="images/tai-110.jpg" alt="建築前四兄弟自拍，陽光照得大家瞇起眼" loading="lazy"><figcaption>建築前四兄弟自拍，陽光照得大家瞇起眼<span>2022-11-28 09:32</span></figcaption></figure>
+<figure><img src="images/tai-111.jpg" alt="筆直公路伸向遠山，兩旁是綠色田野" loading="lazy"><figcaption>筆直公路伸向遠山，兩旁是綠色田野<span>2022-11-28 10:18</span></figcaption></figure>
+<figure><img src="images/tai-112.jpg" alt="一人站在公路中央張開雙臂，擁抱藍天" loading="lazy"><figcaption>一人站在公路中央張開雙臂，擁抱藍天<span>2022-11-28 10:20</span></figcaption></figure>
+<figure><img src="images/tai-113.jpg" alt="站在公路黃線旁指向遠方，群山在身後" loading="lazy"><figcaption>站在公路黃線旁指向遠方，群山在身後<span>2022-11-28 10:21</span></figcaption></figure>
+<figure><img src="images/tai-114.jpg" alt="在公路中央蹲馬步，擺出搞笑的姿勢" loading="lazy"><figcaption>在公路中央蹲馬步，擺出搞笑的姿勢<span>2022-11-28 10:21</span></figcaption></figure>
+<figure><img src="images/tai-115.jpg" alt="坐在公路中央伸直一條腿，悠閒入鏡" loading="lazy"><figcaption>坐在公路中央伸直一條腿，悠閒入鏡<span>2022-11-28 10:21</span></figcaption></figure>
+<figure><img src="images/tai-116.jpg" alt="廣闊草原盡頭，是一整排雲霧繚繞的青山" loading="lazy"><figcaption>廣闊草原盡頭，是一整排雲霧繚繞的青山<span>2022-11-28 10:22</span></figcaption></figure>
+<figure><img src="images/tai-117.jpg" alt="公路旁金黃田野與青山，白雲壓在山頭" loading="lazy"><figcaption>公路旁金黃田野與青山，白雲壓在山頭<span>2022-11-28 10:35</span></figcaption></figure>
+<figure><img src="images/tai-118.jpg" alt="四兄弟站在公路上，身後田野連著海面" loading="lazy"><figcaption>四兄弟站在公路上，身後田野連著海面<span>2022-11-28 10:45</span></figcaption></figure>
+<figure><img src="images/tai-119.jpg" alt="四兄弟在公路上高舉雙手，跳躍歡呼" loading="lazy"><figcaption>四兄弟在公路上高舉雙手，跳躍歡呼<span>2022-11-28 10:46</span></figcaption></figure>
+<figure><img src="images/tai-120.jpg" alt="田野後方群山起伏，白雲停在山巔上" loading="lazy"><figcaption>田野後方群山起伏，白雲停在山巔上<span>2022-11-28 10:49</span></figcaption></figure>
+<figure><img src="images/tai-121.jpg" alt="綠色田野一路延伸到海邊，藍天無際" loading="lazy"><figcaption>綠色田野一路延伸到海邊，藍天無際<span>2022-11-28 11:13</span></figcaption></figure>
+<figure><img src="images/tai-122.jpg" alt="兄弟們站在木棧露台上，望向田野風景" loading="lazy"><figcaption>兄弟們站在木棧露台上，望向田野風景<span>2022-11-28 11:13</span></figcaption></figure>
+<figure><img src="images/tai-123.jpg" alt="水塘映著藍天，田野盡頭是蔚藍海面" loading="lazy"><figcaption>水塘映著藍天，田野盡頭是蔚藍海面<span>2022-11-28 11:16</span></figcaption></figure>
+<figure><img src="images/tai-124.jpg" alt="村落藏在綠色田野間，群山披著雲霧" loading="lazy"><figcaption>村落藏在綠色田野間，群山披著雲霧<span>2022-11-28 11:17</span></figcaption></figure>
+<figure><img src="images/tai-125.jpg" alt="四兄弟站在露台欄杆前，山海都在身後" loading="lazy"><figcaption>四兄弟站在露台欄杆前，山海都在身後<span>2022-11-28 11:20</span></figcaption></figure>
+</div></section>
+<section id="ch8"><div class="date">2022 年 11 月 28 日</div><h2>11月28日 · 七彩龍蝦大餐</h2><p>中午的重頭戲：七彩龍蝦。店員從地上抓起活龍蝦放上電子秤，長鬚伸展、花紋斑斕；四位兄弟輪流蹲下來抱著牠合照，一個比一個笑得開心。接著生魚片、龍蝦湯、整桌海鮮上紅圓桌，舉杯自拍——這一餐，值得專程記住。</p><div class="grid"><figure><img src="images/tai-126.jpg" alt="花紋斑斕的龍蝦特寫，觸鬚與斑點分明" loading="lazy"><figcaption>花紋斑斕的龍蝦特寫，觸鬚與斑點分明<span>2022-11-28</span></figcaption></figure>
+<figure><img src="images/tai-127.jpg" alt="白色三層建築前停著車，藍天白雲高照" loading="lazy"><figcaption>白色三層建築前停著車，藍天白雲高照<span>2022-11-28 12:07</span></figcaption></figure>
+<figure><img src="images/tai-128.jpg" alt="店員彎腰從水泥地上抓起活龍蝦，準備秤重" loading="lazy"><figcaption>店員彎腰從水泥地上抓起活龍蝦，準備秤重<span>2022-11-28 12:38</span></figcaption></figure>
+<figure><img src="images/tai-129.jpg" alt="店員把龍蝦放進電子秤上的黑籃子裡秤重" loading="lazy"><figcaption>店員把龍蝦放進電子秤上的黑籃子裡秤重<span>2022-11-28 12:38</span></figcaption></figure>
+<figure><img src="images/tai-130.jpg" alt="黑籃子坐在電子秤上，龍蝦在籃底待秤" loading="lazy"><figcaption>黑籃子坐在電子秤上，龍蝦在籃底待秤<span>2022-11-28 12:38</span></figcaption></figure>
+<figure><img src="images/tai-131.jpg" alt="七彩龍蝦趴在洗石子地上，長鬚向兩側伸展" loading="lazy"><figcaption>七彩龍蝦趴在洗石子地上，長鬚向兩側伸展<span>2022-11-28 12:39</span></figcaption></figure>
+<figure><img src="images/tai-132.jpg" alt="黑衣兄弟蹲在磚牆邊，笑著抱起大龍蝦合照" loading="lazy"><figcaption>黑衣兄弟蹲在磚牆邊，笑著抱起大龍蝦合照<span>2022-11-28 12:39</span></figcaption></figure>
+<figure><img src="images/tai-133.jpg" alt="白衣兄弟蹲著雙手捧龍蝦，對著鏡頭笑" loading="lazy"><figcaption>白衣兄弟蹲著雙手捧龍蝦，對著鏡頭笑<span>2022-11-28 12:40</span></figcaption></figure>
+<figure><img src="images/tai-134.jpg" alt="藍衣兄弟蹲在地上抓龍蝦，同伴站在後方看" loading="lazy"><figcaption>藍衣兄弟蹲在地上抓龍蝦，同伴站在後方看<span>2022-11-28 12:40</span></figcaption></figure>
+<figure><img src="images/tai-135.jpg" alt="藍衣兄弟站著抱起龍蝦，餐廳紅椅在身後" loading="lazy"><figcaption>藍衣兄弟站著抱起龍蝦，餐廳紅椅在身後<span>2022-11-28 12:40</span></figcaption></figure>
+<figure><img src="images/tai-136.jpg" alt="藍衣兄弟提著龍蝦長鬚，站在海底壁畫前笑" loading="lazy"><figcaption>藍衣兄弟提著龍蝦長鬚，站在海底壁畫前笑<span>2022-11-28 12:41</span></figcaption></figure>
+<figure><img src="images/tai-137.jpg" alt="桌上生魚片拼盤配薑絲與蘿蔔絲，旁邊是飲料杯" loading="lazy"><figcaption>桌上生魚片拼盤配薑絲與蘿蔔絲，旁邊是飲料杯<span>2022-11-28 12:52</span></figcaption></figure>
+<figure><img src="images/tai-138.jpg" alt="藍衣兄弟坐在紅桌邊，面前放著水壺與空盤" loading="lazy"><figcaption>藍衣兄弟坐在紅桌邊，面前放著水壺與空盤<span>2022-11-28 12:53</span></figcaption></figure>
+<figure><img src="images/tai-139.jpg" alt="四位兄弟圍著圓桌舉杯自拍，桌上杯盤已開動" loading="lazy"><figcaption>四位兄弟圍著圓桌舉杯自拍，桌上杯盤已開動<span>2022-11-28 13:01</span></figcaption></figure>
+<figure><img src="images/tai-140.jpg" alt="大碗龍蝦湯上桌，旁邊還有一盤紅燒魚" loading="lazy"><figcaption>大碗龍蝦湯上桌，旁邊還有一盤紅燒魚<span>2022-11-28 13:12</span></figcaption></figure>
+<figure><img src="images/tai-141.jpg" alt="俯拍整桌海鮮：生魚片船、魚料理與小菜齊上" loading="lazy"><figcaption>俯拍整桌海鮮：生魚片船、魚料理與小菜齊上<span>2022-11-28 13:14</span></figcaption></figure>
+<figure><img src="images/tai-142.jpg" alt="兩人站著兩人坐著，圍著紅桌一起看鏡頭" loading="lazy"><figcaption>兩人站著兩人坐著，圍著紅桌一起看鏡頭<span>2022-11-28 13:14</span></figcaption></figure>
+<figure><img src="images/tai-143.jpg" alt="四位兄弟在滿桌菜前比手勢，開心合照一張" loading="lazy"><figcaption>四位兄弟在滿桌菜前比手勢，開心合照一張<span>2022-11-28 13:15</span></figcaption></figure>
+<figure><img src="images/tai-144.jpg" alt="筷子夾起生魚片，旁邊盤裡還有整尾的魚" loading="lazy"><figcaption>筷子夾起生魚片，旁邊盤裡還有整尾的魚<span>2022-11-28 13:19</span></figcaption></figure>
+</div></section>
+<section id="ch9"><div class="date">2022 年 11 月 28 日</div><h2>11月28日 · 礫石灘跳躍，北回歸線</h2><p>下午沿海岸走：瞭望塔、河口小船、礫石灘。到了灘上，四位兄弟同時跳起，雙手高舉向天，連黑狗都跟著跑；個人跳一人一張，騰空的瞬間誰也不輸誰。椰子樹草地上躺平曬太陽，再到北回歸線標誌塔下留影——站在北緯二十三度半，慶祝的方式還是一樣：跳起來，笑出來。晚上剉冰一碗，民宿客廳夜聊收尾。</p><div class="grid"><figure><img src="images/tai-145.jpg" alt="木造瞭望塔立在藍天下，後方就是沙灘與海" loading="lazy"><figcaption>木造瞭望塔立在藍天下，後方就是沙灘與海<span>2022-11-28 14:34</span></figcaption></figure>
+<figure><img src="images/tai-146.jpg" alt="筆直道路通向綠山，藍天白雲下幾乎沒有車" loading="lazy"><figcaption>筆直道路通向綠山，藍天白雲下幾乎沒有車<span>2022-11-28 14:34</span></figcaption></figure>
+<figure><img src="images/tai-147.jpg" alt="木紋外牆的房子掛著燈籠，門前綠籬修剪整齊" loading="lazy"><figcaption>木紋外牆的房子掛著燈籠，門前綠籬修剪整齊<span>2022-11-28 14:34</span></figcaption></figure>
+<figure><img src="images/tai-148.jpg" alt="草地上巨大的拱形裝置框住海面，有人站在底下" loading="lazy"><figcaption>草地上巨大的拱形裝置框住海面，有人站在底下<span>2022-11-28 14:35</span></figcaption></figure>
+<figure><img src="images/tai-149.jpg" alt="河口淺灘停著小船，遠處海面與藍天連成一片" loading="lazy"><figcaption>河口淺灘停著小船，遠處海面與藍天連成一片<span>2022-11-28 14:36</span></figcaption></figure>
+<figure><img src="images/tai-150.jpg" alt="岸邊綁著幾艘膠筏，礁石與海水就在前方" loading="lazy"><figcaption>岸邊綁著幾艘膠筏，礁石與海水就在前方<span>2022-11-28 14:37</span></figcaption></figure>
+<figure><img src="images/tai-151.jpg" alt="淺水裡露出白色礁岩，背後是層層綠山" loading="lazy"><figcaption>淺水裡露出白色礁岩，背後是層層綠山<span>2022-11-28 14:39</span></figcaption></figure>
+<figure><img src="images/tai-152.jpg" alt="礫石灘邊一灣平靜海水，雲影落在山頭上" loading="lazy"><figcaption>礫石灘邊一灣平靜海水，雲影落在山頭上<span>2022-11-28 14:40</span></figcaption></figure>
+<figure><img src="images/tai-153.jpg" alt="一個人走在灰色礫石灘上，海浪在遠處翻白" loading="lazy"><figcaption>一個人走在灰色礫石灘上，海浪在遠處翻白<span>2022-11-28 14:44</span></figcaption></figure>
+<figure><img src="images/tai-154.jpg" alt="四位兄弟站在礫石堆頂上，身邊還跟著一隻狗" loading="lazy"><figcaption>四位兄弟站在礫石堆頂上，身邊還跟著一隻狗<span>2022-11-28 14:52</span></figcaption></figure>
+<figure><img src="images/tai-155.jpg" alt="四位兄弟在礫石灘同時跳起，雙手高舉向天" loading="lazy"><figcaption>四位兄弟在礫石灘同時跳起，雙手高舉向天<span>2022-11-28 14:55</span></figcaption></figure>
+<figure><img src="images/tai-156.jpg" alt="藍衣兄弟在沙灘上舉手伸展，黑狗站在旁邊" loading="lazy"><figcaption>藍衣兄弟在沙灘上舉手伸展，黑狗站在旁邊<span>2022-11-28 14:56</span></figcaption></figure>
+<figure><img src="images/tai-157.jpg" alt="白衣兄弟在海邊騰空張開四肢，浪花在身後" loading="lazy"><figcaption>白衣兄弟在海邊騰空張開四肢，浪花在身後<span>2022-11-28 14:56</span></figcaption></figure>
+<figure><img src="images/tai-158.jpg" alt="兄弟在沙灘上邁步奔跑，黑狗跟在腳邊" loading="lazy"><figcaption>兄弟在沙灘上邁步奔跑，黑狗跟在腳邊<span>2022-11-28 14:58</span></figcaption></figure>
+<figure><img src="images/tai-159.jpg" alt="藍衣兄弟高高躍起單手向天，黑狗在旁看著" loading="lazy"><figcaption>藍衣兄弟高高躍起單手向天，黑狗在旁看著<span>2022-11-28 14:58</span></figcaption></figure>
+<figure><img src="images/tai-160.jpg" alt="黑衣兄弟在沙灘上躍起奔跑，遠處小狗跟著" loading="lazy"><figcaption>黑衣兄弟在沙灘上躍起奔跑，遠處小狗跟著<span>2022-11-28 14:59</span></figcaption></figure>
+<figure><img src="images/tai-161.jpg" alt="綠色河堤旁停滿小船，河水繞著青山入海" loading="lazy"><figcaption>綠色河堤旁停滿小船，河水繞著青山入海<span>2022-11-28 15:04</span></figcaption></figure>
+<figure><img src="images/tai-162.jpg" alt="椰子樹下大片草地，茅草涼亭望向遠山" loading="lazy"><figcaption>椰子樹下大片草地，茅草涼亭望向遠山<span>2022-11-28 15:11</span></figcaption></figure>
+<figure><img src="images/tai-163.jpg" alt="兩位兄弟在椰子樹草地上勾肩，舉手比姿勢" loading="lazy"><figcaption>兩位兄弟在椰子樹草地上勾肩，舉手比姿勢<span>2022-11-28 15:12</span></figcaption></figure>
+<figure><img src="images/tai-164.jpg" alt="四位兄弟站在草地椰子樹下，齊齊舉手合照" loading="lazy"><figcaption>四位兄弟站在草地椰子樹下，齊齊舉手合照<span>2022-11-28 15:15</span></figcaption></figure>
+<figure><img src="images/tai-165.jpg" alt="靜浦部落生活公約說明牌，立在草地邊" loading="lazy"><figcaption>靜浦部落生活公約說明牌，立在草地邊<span>2022-11-28 15:17</span></figcaption></figure>
+<figure><img src="images/tai-166.jpg" alt="藍衣兄弟大字躺在草坡上，享受午後的陽光" loading="lazy"><figcaption>藍衣兄弟大字躺在草坡上，享受午後的陽光<span>2022-11-28 15:26</span></figcaption></figure>
+<figure><img src="images/tai-167.jpg" alt="北回歸線遊憩區石碑與白色標誌塔立在藍天下" loading="lazy"><figcaption>北回歸線遊憩區石碑與白色標誌塔立在藍天下<span>2022-11-28 15:42</span></figcaption></figure>
+<figure><img src="images/tai-168.jpg" alt="白色北回歸線標誌塔高聳入雲，階梯通向塔基" loading="lazy"><figcaption>白色北回歸線標誌塔高聳入雲，階梯通向塔基<span>2022-11-28 15:45</span></figcaption></figure>
+<figure><img src="images/tai-169.jpg" alt="海岸公路邊停著一排車，遠處海面閃著光" loading="lazy"><figcaption>海岸公路邊停著一排車，遠處海面閃著光<span>2022-11-28 15:45</span></figcaption></figure>
+<figure><img src="images/tai-170.jpg" alt="一碗剉冰鋪滿紅豆、芒果與粉條，晚上來一碗" loading="lazy"><figcaption>一碗剉冰鋪滿紅豆、芒果與粉條，晚上來一碗<span>2022-11-28 19:14</span></figcaption></figure>
+<figure><img src="images/tai-171.jpg" alt="夜裡三位兄弟坐在民宿客廳，圍著茶几吃喝聊天" loading="lazy"><figcaption>夜裡三位兄弟坐在民宿客廳，圍著茶几吃喝聊天<span>2022-11-28 21:30</span></figcaption></figure>
+</div></section>
+<section id="ch10"><div class="date">2022 年 11 月 29 日</div><h2>11月29日 · 小野柳岩岸</h2><p>最後一天先看海：海岸步道、礁岩、岬角，然後走進富岡地質公園小野柳。老樹枝幹交錯成拱門，平坦岩層像一條路延伸向海岸，潮池映著藍天，傾斜岩層指向大海。四位兄弟在礁岩間合影、搞怪、登岩舉手——大自然把石頭排成這樣，我們負責站在上面笑。</p><div class="grid"><figure><img src="images/tai-172.jpg" alt="四位兄弟站在海岸步道上，背後是礁岩與大海" loading="lazy"><figcaption>四位兄弟站在海岸步道上，背後是礁岩與大海<span>2022-11-29</span></figcaption></figure>
+<figure><img src="images/tai-173.jpg" alt="四位兄弟站在礫石步道上，笑著面對鏡頭" loading="lazy"><figcaption>四位兄弟站在礫石步道上，笑著面對鏡頭<span>2022-11-29</span></figcaption></figure>
+<figure><img src="images/tai-174.jpg" alt="四位兄弟在清水模建築前自拍，有人比著手勢" loading="lazy"><figcaption>四位兄弟在清水模建築前自拍，有人比著手勢<span>2022-11-29 09:39</span></figcaption></figure>
+<figure><img src="images/tai-175.jpg" alt="清水模民宿外觀，木門旁種著盆栽曬著太陽" loading="lazy"><figcaption>清水模民宿外觀，木門旁種著盆栽曬著太陽<span>2022-11-29 09:39</span></figcaption></figure>
+<figure><img src="images/tai-176.jpg" alt="黑色礁岩海岸線綿延，浪花拍打著岩岸" loading="lazy"><figcaption>黑色礁岩海岸線綿延，浪花拍打著岩岸<span>2022-11-29 10:59</span></figcaption></figure>
+<figure><img src="images/tai-177.jpg" alt="草坡懸崖邊望向大海，遠山罩著一排白雲" loading="lazy"><figcaption>草坡懸崖邊望向大海，遠山罩著一排白雲<span>2022-11-29 11:01</span></figcaption></figure>
+<figure><img src="images/tai-178.jpg" alt="沿海步道繞著綠色岬角，一人走在小徑上" loading="lazy"><figcaption>沿海步道繞著綠色岬角，一人走在小徑上<span>2022-11-29 11:01</span></figcaption></figure>
+<figure><img src="images/tai-179.jpg" alt="低矮綠灌木鋪滿前景，海浪在礁岩邊翻湧" loading="lazy"><figcaption>低矮綠灌木鋪滿前景，海浪在礁岩邊翻湧<span>2022-11-29 11:06</span></figcaption></figure>
+<figure><img src="images/tai-180.jpg" alt="綠色海岸草坡延伸向礁岩，海浪在岬角邊拍打" loading="lazy"><figcaption>綠色海岸草坡延伸向礁岩，海浪在岬角邊拍打<span>2022-11-29 11:07</span></figcaption></figure>
+<figure><img src="images/tai-181.jpg" alt="雲影落在遠山上，浪花沿著彎曲海岸線展開" loading="lazy"><figcaption>雲影落在遠山上，浪花沿著彎曲海岸線展開<span>2022-11-29 11:07</span></figcaption></figure>
+<figure><img src="images/tai-182.jpg" alt="解說牌寫著富岡地質公園小野柳，介紹雨林植物" loading="lazy"><figcaption>解說牌寫著富岡地質公園小野柳，介紹雨林植物<span>2022-11-29 11:24</span></figcaption></figure>
+<figure><img src="images/tai-183.jpg" alt="老樹枝幹交錯成拱門，陽光在石板步道灑下影子" loading="lazy"><figcaption>老樹枝幹交錯成拱門，陽光在石板步道灑下影子<span>2022-11-29 11:24</span></figcaption></figure>
+<figure><img src="images/tai-184.jpg" alt="高大的椰子樹林立在草地上，藍天從葉縫透出" loading="lazy"><figcaption>高大的椰子樹林立在草地上，藍天從葉縫透出<span>2022-11-29 11:27</span></figcaption></figure>
+<figure><img src="images/tai-185.jpg" alt="平坦的岩層像一條路，筆直延伸向遠方海岸" loading="lazy"><figcaption>平坦的岩層像一條路，筆直延伸向遠方海岸<span>2022-11-29 11:28</span></figcaption></figure>
+<figure><img src="images/tai-186.jpg" alt="四位兄弟站在岩層步道上自拍，身後是草地與海" loading="lazy"><figcaption>四位兄弟站在岩層步道上自拍，身後是草地與海<span>2022-11-29 11:29</span></figcaption></figure>
+<figure><img src="images/tai-187.jpg" alt="四人並肩站在岩岸草地前，背後是奇形怪石" loading="lazy"><figcaption>四人並肩站在岩岸草地前，背後是奇形怪石<span>2022-11-29 11:30</span></figcaption></figure>
+<figure><img src="images/tai-188.jpg" alt="岩層溝槽積著小水窪，怪石在步道兩旁堆疊" loading="lazy"><figcaption>岩層溝槽積著小水窪，怪石在步道兩旁堆疊<span>2022-11-29 11:30</span></figcaption></figure>
+<figure><img src="images/tai-189.jpg" alt="遼闊藍天下，幾個人影站在海邊的大岩石上" loading="lazy"><figcaption>遼闊藍天下，幾個人影站在海邊的大岩石上<span>2022-11-29 11:31</span></figcaption></figure>
+<figure><img src="images/tai-190.jpg" alt="潮池映著藍天，層層岩石一路延伸到海邊" loading="lazy"><figcaption>潮池映著藍天，層層岩石一路延伸到海邊<span>2022-11-29 11:32</span></figcaption></figure>
+<figure><img src="images/tai-191.jpg" alt="三位兄弟站在礁岩間合影，身後浪花拍岸" loading="lazy"><figcaption>三位兄弟站在礁岩間合影，身後浪花拍岸<span>2022-11-29 11:34</span></figcaption></figure>
+<figure><img src="images/tai-192.jpg" alt="三人站在起伏的礁岩上，遠方海面閃著光" loading="lazy"><figcaption>三人站在起伏的礁岩上，遠方海面閃著光<span>2022-11-29 11:35</span></figcaption></figure>
+<figure><img src="images/tai-193.jpg" alt="四位兄弟擠進鏡頭自拍，礁岩與大海在身後" loading="lazy"><figcaption>四位兄弟擠進鏡頭自拍，礁岩與大海在身後<span>2022-11-29 11:35</span></figcaption></figure>
+<figure><img src="images/tai-194.jpg" alt="兄弟們在礁岩前比手勢搞怪，笑得開懷" loading="lazy"><figcaption>兄弟們在礁岩前比手勢搞怪，笑得開懷<span>2022-11-29 11:35</span></figcaption></figure>
+<figure><img src="images/tai-195.jpg" alt="層層紋理的巨岩夾出一道深縫，抬頭只見藍天" loading="lazy"><figcaption>層層紋理的巨岩夾出一道深縫，抬頭只見藍天<span>2022-11-29 11:37</span></figcaption></figure>
+<figure><img src="images/tai-196.jpg" alt="一人站上高聳岩石舉起手臂，藍天襯得格外醒目" loading="lazy"><figcaption>一人站上高聳岩石舉起手臂，藍天襯得格外醒目<span>2022-11-29 11:37</span></figcaption></figure>
+<figure><img src="images/tai-197.jpg" alt="平坦岩層如階梯入海，海浪在礁石間翻白" loading="lazy"><figcaption>平坦岩層如階梯入海，海浪在礁石間翻白<span>2022-11-29 11:39</span></figcaption></figure>
+<figure><img src="images/tai-198.jpg" alt="浪花猛烈撞上黑色礁岩，水花四濺向天空" loading="lazy"><figcaption>浪花猛烈撞上黑色礁岩，水花四濺向天空<span>2022-11-29 11:39</span></figcaption></figure>
+<figure><img src="images/tai-199.jpg" alt="傾斜的岩層指向大海，浪花在石縫間翻騰" loading="lazy"><figcaption>傾斜的岩層指向大海，浪花在石縫間翻騰<span>2022-11-29 11:39</span></figcaption></figure>
+<figure><img src="images/tai-200.jpg" alt="潮池邊躺著一顆圓形岩石，表面布滿小孔洞" loading="lazy"><figcaption>潮池邊躺著一顆圓形岩石，表面布滿小孔洞<span>2022-11-29 11:40</span></figcaption></figure>
+<figure><img src="images/tai-201.jpg" alt="淺淺潮池映著天光，黑色礁岩環繞著水面" loading="lazy"><figcaption>淺淺潮池映著天光，黑色礁岩環繞著水面<span>2022-11-29 11:41</span></figcaption></figure>
+</div></section>
+<section id="ch11"><div class="date">2022 年 11 月 29 日</div><h2>11月29日 · 釋迦甜，拉麵收尾</h2><p>路邊釋迦攤一箱箱排開，蹲下來挑一顆，對著鏡頭笑；彩色字母地標前舉手合影，圓形水池邊坐成一排看海。夜裡提著大包小包走在街邊，最後用一桌拉麵收尾——四位兄弟圍著滿桌拉麵合影，第二屆男人行，台東，圓滿。</p><div class="grid"><figure><img src="images/tai-202.jpg" alt="路邊攤擺滿一箱箱釋迦，攤主與客人隔著水果交談" loading="lazy"><figcaption>路邊攤擺滿一箱箱釋迦，攤主與客人隔著水果交談<span>2022-11-29 13:48</span></figcaption></figure>
+<figure><img src="images/tai-203.jpg" alt="一人蹲在釋迦堆旁挑選，對著鏡頭露出笑容" loading="lazy"><figcaption>一人蹲在釋迦堆旁挑選，對著鏡頭露出笑容<span>2022-11-29 13:48</span></figcaption></figure>
+<figure><img src="images/tai-204.jpg" alt="站在高處望向大海，綠樹在前景輕輕搖曳" loading="lazy"><figcaption>站在高處望向大海，綠樹在前景輕輕搖曳<span>2022-11-29 14:14</span></figcaption></figure>
+<figure><img src="images/tai-205.jpg" alt="四位兄弟拿著飲品自拍，彎曲海岸在身後展開" loading="lazy"><figcaption>四位兄弟拿著飲品自拍，彎曲海岸在身後展開<span>2022-11-29 14:15</span></figcaption></figure>
+<figure><img src="images/tai-206.jpg" alt="彩色字母TAIMALI立在海邊，藍天白雲作背景" loading="lazy"><figcaption>彩色字母TAIMALI立在海邊，藍天白雲作背景<span>2022-11-29 14:17</span></figcaption></figure>
+<figure><img src="images/tai-207.jpg" alt="四人站在彩色字母後舉起雙手，海天一色" loading="lazy"><figcaption>四人站在彩色字母後舉起雙手，海天一色<span>2022-11-29 14:23</span></figcaption></figure>
+<figure><img src="images/tai-208.jpg" alt="陰雲下遠望海岸，綠色樹叢鋪滿前景山坡" loading="lazy"><figcaption>陰雲下遠望海岸，綠色樹叢鋪滿前景山坡<span>2022-11-29 14:50</span></figcaption></figure>
+<figure><img src="images/tai-209.jpg" alt="一人站在圓形水池邊舉起雙手，倒影映在水面" loading="lazy"><figcaption>一人站在圓形水池邊舉起雙手，倒影映在水面<span>2022-11-29 14:56</span></figcaption></figure>
+<figure><img src="images/tai-210.jpg" alt="四位兄弟坐在圓形水池邊合影，身後是海與雲" loading="lazy"><figcaption>四位兄弟坐在圓形水池邊合影，身後是海與雲<span>2022-11-29 14:57</span></figcaption></figure>
+<figure><img src="images/tai-211.jpg" alt="兩人沿著龜裂的水泥小路走來，兩旁是果園" loading="lazy"><figcaption>兩人沿著龜裂的水泥小路走來，兩旁是果園<span>2022-11-29 15:02</span></figcaption></figure>
+<figure><img src="images/tai-212.jpg" alt="夜裡提著大包小包走在街邊，旅程接近尾聲" loading="lazy"><figcaption>夜裡提著大包小包走在街邊，旅程接近尾聲<span>2022-11-29 18:17</span></figcaption></figure>
+<figure><img src="images/tai-213.jpg" alt="一排白色燈籠掛在拉麵店廚房上方，師傅忙著備餐" loading="lazy"><figcaption>一排白色燈籠掛在拉麵店廚房上方，師傅忙著備餐<span>2022-11-29 18:32</span></figcaption></figure>
+<figure><img src="images/tai-214.jpg" alt="兄弟們坐在木桌前翻看菜單，服務人員在旁等候" loading="lazy"><figcaption>兄弟們坐在木桌前翻看菜單，服務人員在旁等候<span>2022-11-29 18:38</span></figcaption></figure>
+<figure><img src="images/tai-215.jpg" alt="四位兄弟圍著滿桌拉麵合影，為台東行畫下句點" loading="lazy"><figcaption>四位兄弟圍著滿桌拉麵合影，為台東行畫下句點<span>2022-11-29 18:50</span></figcaption></figure>
+</div></section>
+<section id="mood" class="mood"><div class="date">心情寫照</div><h2>橋頭的咖啡，追夢的人</h2><p>第二屆男人行，走法很平凡：高鐵到高雄、租一台車、住民宿，四位兄弟往台東開。沒有登頂、沒有馬拉松，挑戰不在行程表上——這一趟的主題，後來想想，是「旅行中總是有些驚奇及奇遇」。</p>
+<p>驚奇先從風景開始：三仙台八拱橋跨過礫石灘，四個人拿著飲料並排站在橋下；新港漁港的海鮮熱氣正盛；礫石灘上四個人同時跳起來，連黑狗都跟著跑；北回歸線的白塔下，站在北緯二十三度半曬太陽。這些都是排得出來的行程，拍得下來的照片。</p>
+<p>真正的奇遇在東河。舊東河橋旁，樹下擺著長長的竹桌，我們圍坐喝咖啡，咖啡廳的女孩端來飲品，輕輕放在桌上。Luo 記得，那一帶還有猴子。當時只覺得這地方舒服、步調慢得剛剛好，喝完就走上橋面看夕陽，沒多想。</p>
+<p>後來才知道，那間「千千咖啡」是女孩千千（楊千霈）獨自經營、追逐夢想的地方。她原本是都市上班族，環島時在東河停了下來，從打工換宿、睡在車上起步，把一間被叫做「蛇窟」的破舊老屋，用兩年時間一點一點改成咖啡廳和「東河老宿舍」民宿。最辛苦的時候她說：「只要今天來一組客人，點一份咖啡，我就有 200 元吃飯了。」我們造訪的是舊東河橋旁的原址，後來她搬到消防隊對面，繼續把日子過成自己想要的樣子。（故事來源：<a href="https://zeno.fm/podcast/chuang-ye-ge-zhong-lang/episodes/ep-33-ba-she-ku-bian-cheng-ka-fei-ting-ba-fei-xu-bian-cheng-wen-qing-min-su-ni-mei-ting-guo-de-chuang-ye-gu-shi-lai-zi-zuichill-de-dong-he-ft-qian-qian-ka-feix-dong-he-lao-su-shexlafin-chuang-ban-ren-yang-qian-pei/" target="_blank" rel="noopener">Podcast《創業各種浪》EP33，2025 年 4 月 18 日</a>）</p>
+<p>原來那個下午，我們喝的不只是一杯咖啡，是一個人的夢想正在營業。旅行最奇妙的地方就在這裡：你以為只是路過一座橋、坐在橋頭的竹桌旁，後來才發現，自己曾經坐在別人人生轉彎的地方，喝了一杯她親手端來的飲品。</p>
+<p>奇遇還沒完。隔天中午，七彩龍蝦上桌——先秤重、再輪流抱著合照，最後變成紅圓桌上的龍蝦湯和滿桌海鮮，四個人舉杯大笑（Luo 記得，那一頓是在花蓮吃的）。路上還遇見一位科技業老闆，聊了什麼如今記不清了，只記得那種「怎麼會在這裡遇到」的驚喜感。驚奇不必都記得清清楚楚，記得當下的笑聲就夠了。</p>
+<p>最後一天，釋迦攤前蹲下來挑水果，拉麵桌邊圍成一圈收尾。四位兄弟，一台租來的車，一條海岸公路——第二屆男人行沒有驚天動地的挑戰，卻在橋頭遇見一個追夢的人，在餐桌上抱起一隻七彩龍蝦。旅行中總是有些驚奇及奇遇，而我們要做的，只是把車開慢一點，把咖啡喝完，再上路。</p></section>
+<div id="lb"><button id="close">×</button><button id="prev">‹</button><img id="lbimg"><button id="next">›</button><div id="cap"></div></div>
+<script>var imgs=[].slice.call(document.querySelectorAll('figure img')),cur=0,lb=document.getElementById('lb');
+function show(i){cur=(i+imgs.length)%imgs.length;document.getElementById('lbimg').src=imgs[cur].src;document.getElementById('cap').textContent=imgs[cur].alt;lb.style.display='block'}
+imgs.forEach(function(im,i){im.onclick=function(){show(i)}});
+document.getElementById('close').onclick=function(){lb.style.display='none'};
+document.getElementById('prev').onclick=function(e){e.stopPropagation();show(cur-1)};
+document.getElementById('next').onclick=function(e){e.stopPropagation();show(cur+1)};
+document.addEventListener('keydown',function(e){if(lb.style.display!=='block')return;if(e.key==='Escape')lb.style.display='none';if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});</script>
+<script>
+(function(){
+var header=document.querySelector('header');
+if(header){var bg=getComputedStyle(header).backgroundImage;if(bg&&bg!=='none'){document.documentElement.style.setProperty('--hero',bg);header.style.backgroundImage='none';}}
+var bar=document.createElement('div');bar.id='progress';document.body.appendChild(bar);
+var tb=document.createElement('button');tb.id='topBtn';tb.textContent='↑';tb.title='回到頂部';tb.onclick=function(){scrollTo({top:0,behavior:'smooth'})};document.body.appendChild(tb);
+var hd=document.querySelector('header>div,.hero .t');
+addEventListener('scroll',function(){var h=document.documentElement,y=h.scrollTop;bar.style.width=(y/(h.scrollHeight-h.clientHeight)*100)+'%';tb.classList.toggle('show',y>700);if(hd&&y<innerHeight)hd.style.transform='translateY('+(y*.28)+'px)';},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.1});
+document.querySelectorAll('figure,.card').forEach(function(f,i){f.style.transitionDelay=(i%4)*70+'ms';io.observe(f);});
+document.querySelectorAll('section h2,.ch h2').forEach(function(el){io.observe(el);});
+if(matchMedia('(pointer:fine)').matches){document.querySelectorAll('figure,.card').forEach(function(f){
+ f.addEventListener('pointermove',function(e){var r=f.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;f.style.transform='translateY(-6px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)';});
+ f.addEventListener('pointerleave',function(){f.style.transform='';});
+});}
+var secs=[].slice.call(document.querySelectorAll('section[id]')),links=[].slice.call(document.querySelectorAll('nav a'));
+if(secs.length&&links.length){var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('active',a.hash==='#'+e.target.id);});});},{rootMargin:'-35% 0px -55% 0px'});secs.forEach(function(s){io2.observe(s);});}
+})();
+</script>
+</body></html>
